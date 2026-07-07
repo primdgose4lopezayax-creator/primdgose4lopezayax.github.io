@@ -1,5 +1,3 @@
-# primdgose4lopezayax.github.io
-<!DOCTYPE html>
 <html lang="es-MX">
 <head>
     <meta charset="UTF-8">

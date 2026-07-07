@@ -425,7 +425,7 @@
     <section class="portada" id="portada">
         <img class="escudo" src="https://lh3.googleusercontent.com/a-/ALV-UjVwwf1TvGki3EwJPTjA13XQk9OXVHNs6FhUFIiE4J-eDnD8w5I=s360-p-k-rw-no" alt="Escudo Celerino Cano Palacio">
         <h1 class="nombre-escuela">Celerino Cano Palacio</h1>
-        <p class="lema">« Educando forjaremos un México mejor »</p>
+        <p class="lema">«Educando forjaremos un México mejor»</p>
         <span class="anio">Ciclo escolar 2025 - 2026</span>
         <div class="decoracion-portada">
             <i class="fas fa-graduation-cap"></i>
